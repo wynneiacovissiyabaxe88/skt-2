@@ -2,7 +2,7 @@
 
 Repository: skt-2; branch: part-0003.
 
-Sitemap main commit: `3015f43b59e935a54237339cc3f9f9ae253fc0ac`.
+Sitemap main commit: `fc03c7ea48bee5929bd259d0eefae689fed9dd3e`.
 
 These counts describe this run. Previously successful pages are retained.
 
@@ -10,46 +10,19 @@ These counts describe this run. Previously successful pages are retained.
 |---|---:|
 | Assigned URLs | 1817 |
 | Processed | 1817 |
-| Successful | 0 |
-| Failed | 1817 |
+| Successful | 1817 |
+| Failed | 0 |
 | Already successful / skipped | 0 |
 | Pages no longer in sitemap | 0 |
-| Successful pages in current sitemap | 0 |
-| Started (UTC) | 2026-12-10T13:57:23.6169935Z |
-| Finished (UTC) | 2026-12-10T14:00:07.3557887Z |
-| Duration | 00:02:43.7387952 |
-| Download bytes | 849093 |
-| Upload bytes | 1280785 |
+| Successful pages in current sitemap | 1817 |
+| Started (UTC) | 2026-12-10T20:31:18.9511906Z |
+| Finished (UTC) | 2026-12-10T21:16:39.2326783Z |
+| Duration | 00:45:20.2814877 |
+| Download bytes | 20030783 |
+| Upload bytes | 1226627 |
 
 Traffic counters cover the HTTP transport used for requests, including redirects and challenge requests; they exclude Git transfers.
 
 ## Errors
 
-| HTTP status / error category | Count |
-|---|---:|
-| HTTP 403 / HTTP 403 | 1796 |
-| HTTP 200 / Successful HTTP response has an empty body | 20 |
-| HTTP 404 / HTTP 404 | 1 |
-
-## Most frequent error
-
-HTTP 403 / HTTP 403 â€” 1796 requests.
-
-Example URL: <code>https://sktorrent.eu/torrent/details.php?id=03013ad454083cee2ab745f3429fe6d37d8a36d8</code>
-
-[Stored response and metadata](pages/29e62eb0d2039a40bb510c34ec2b1017db1c358448e2e0496dacbf8165392d66.html)
-
-Error: <code>HTTP 403</code>
-
-Response excerpt (at most 2,000 bytes, displayed as text):
-
-<pre>&lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
-&lt;html&gt;&lt;head&gt;
-&lt;title&gt;403 Forbidden&lt;/title&gt;
-&lt;/head&gt;&lt;body&gt;
-&lt;h1&gt;Forbidden&lt;/h1&gt;
-&lt;p&gt;You don&#39;t have permission to access this resource.&lt;/p&gt;
-&lt;hr&gt;
-&lt;address&gt;Apache/2.4.25 (Debian) Server at sktorrent.eu Port 443&lt;/address&gt;
-&lt;/body&gt;&lt;/html&gt;
-</pre>
+No failed requests.
